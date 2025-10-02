@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "68def0864aea3d9299d172c3"
+  },
+  "nombre": "Laptop Lenovo",
+  "categoría": "Tecnología",
+  "precio": 2500000,
+  "Cantidad": 1,
+  "idusuario": 11
+},
+{
+  "_id": {
+    "$oid": "68def0864aea3d9299d172c4"
+  },
+  "nombre": "Camiseta",
+  "categoría": "ropa",
+  "precio": 32000,
+  "Cantidad": 2,
+  "idusuario": 13
+},
+{
+  "_id": {
+    "$oid": "68def0864aea3d9299d172c5"
+  },
+  "nombre": "arroz",
+  "categoría": "comida",
+  "precio": 3500,
+  "Cantidad": 3,
+  "idusuario": 10
+},
+{
+  "_id": {
+    "$oid": "68def0864aea3d9299d172c6"
+  },
+  "nombre": "Mouse",
+  "categoría": "Tecnología",
+  "precio": 25000,
+  "Cantidad": 1,
+  "idusuario": 12
+}]

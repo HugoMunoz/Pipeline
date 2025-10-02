@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "68deedfa4aea3d9299d172af"
+  },
+  "nombre": "Juan Maya",
+  "correo": "juan.maya@gmail.com",
+  "edad": 30,
+  "idusuario": 10,
+  "País": "Colombia"
+},
+{
+  "_id": {
+    "$oid": "68deedfa4aea3d9299d172b0"
+  },
+  "nombre": "Carlos Quintero",
+  "correo": "carlos.quintero@gmail.com",
+  "edad": 25,
+  "idusuario": 11,
+  "País": "Chile"
+},
+{
+  "_id": {
+    "$oid": "68deedfa4aea3d9299d172b1"
+  },
+  "nombre": "Jorge Mendez",
+  "correo": "jorge.mendez@gmail.com",
+  "edad": 45,
+  "idusuario": 12,
+  "País": "Colombia"
+},
+{
+  "_id": {
+    "$oid": "68deedfa4aea3d9299d172b2"
+  },
+  "nombre": "Luis Gomez",
+  "correo": "luis.gomez@gmail.com",
+  "edad": 28,
+  "idusuario": 13,
+  "País": "Argentina"
+}]

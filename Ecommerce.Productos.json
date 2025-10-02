@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "68deef594aea3d9299d172ba"
+  },
+  "Nombreproducto": "Portatil Lenovo",
+  "categoría": "Tecnología",
+  "precio": 2500000,
+  "stock": 10
+},
+{
+  "_id": {
+    "$oid": "68deef594aea3d9299d172bb"
+  },
+  "Nombreproducto": "Mouse",
+  "categoría": "Tecnología",
+  "precio": 25000,
+  "stock": 15
+},
+{
+  "_id": {
+    "$oid": "68deef594aea3d9299d172bc"
+  },
+  "Nombreproducto": "Camiseta",
+  "categoría": "Ropa",
+  "precio": 32000,
+  "stock": 25
+},
+{
+  "_id": {
+    "$oid": "68deef594aea3d9299d172bd"
+  },
+  "Nombreproducto": "Arroz",
+  "categoría": "comida",
+  "precio": 3500,
+  "stock": 40
+}]
